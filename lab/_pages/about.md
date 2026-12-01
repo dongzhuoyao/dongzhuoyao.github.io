@@ -249,4 +249,9 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     <p class="small member-focus">Generative models · embodied AI</p>
     <p class="small member-links"><a href="https://yuanyiyan.com/">Homepage</a></p>
   </div>
+  <div class="col-6 col-md-3 text-center person-card">
+    <div class="profile-avatar profile-avatar--initials" aria-hidden="true">RG</div>
+    <h6 class="mb-0">Rongfeng Guo</h6>
+    <p class="text-muted small member-meta">Past Research Intern</p>
+  </div>
 </div>
