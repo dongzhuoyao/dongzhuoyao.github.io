@@ -250,8 +250,12 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     <p class="small member-links"><a href="https://yuanyiyan.com/">Homepage</a></p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
-    <div class="profile-avatar profile-avatar--initials" aria-hidden="true">RG</div>
-    <h6 class="mb-0">Rongfeng Guo</h6>
-    <p class="text-muted small member-meta">Past Research Intern</p>
+    <a href="https://openreview.net/profile?id=~Rongfeng_Guo1" aria-label="Rongfeng Guo on OpenReview">
+      <div class="profile-avatar profile-avatar--initials" aria-hidden="true">RG</div>
+    </a>
+    <h6 class="mb-0"><a href="https://openreview.net/profile?id=~Rongfeng_Guo1">Rongfeng Guo</a></h6>
+    <p class="text-muted small member-meta">Past Research Intern<br>Bachelor’s Student, Shenzhen University (2023–2027)</p>
+    <p class="small member-focus">Recommendation systems · LLM agents</p>
+    <p class="small member-links"><a href="https://openreview.net/profile?id=~Rongfeng_Guo1">OpenReview</a> · <a href="https://orcid.org/0009-0003-3744-3390">ORCID</a></p>
   </div>
 </div>

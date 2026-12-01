@@ -407,6 +407,12 @@ h2[id] {
   background-color: #fff;
 }
 
+.person-card > a,
+.person-card > a:hover,
+.person-card > a:focus {
+  text-decoration: none;
+}
+
 .profile-avatar--initials {
   display: flex;
   align-items: center;
