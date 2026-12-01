@@ -81,17 +81,23 @@ def write_snapshot(path, data):
     temporary.replace(path)
 
 
-def update(scholar_id, output, cache=None, fetch=None):
+def write_snapshots(paths, data):
+    for path in paths:
+        write_snapshot(path, data)
+
+
+def update(scholar_id, output, cache=None, fetch=None, mirrors=()):
+    targets = (output, *mirrors)
     current = read_snapshot(output, scholar_id)
     cached = read_snapshot(cache, scholar_id)
     if cached and (current is None or timestamp(cached) > timestamp(current)):
-        write_snapshot(output, cached)
+        write_snapshots(targets, cached)
         current = cached
     data = fetch_citations(scholar_id, fetch=fetch)
     # A stale CDN response must not overwrite a more recent saved snapshot.
     if current is not None and timestamp(current) > timestamp(data):
         data = current
-    write_snapshot(output, data)
+    write_snapshots(targets, data)
     if cache:
         write_snapshot(cache, data)
     return data
@@ -103,7 +109,12 @@ def main():
     args = parser.parse_args()
     config = yaml.safe_load((ROOT / '_data/socials.yml').read_text())
     try:
-        data = update(config['scholar_userid'], ROOT / '_data/citations.yml', args.cache)
+        data = update(
+            config['scholar_userid'],
+            ROOT / '_data/citations.yml',
+            args.cache,
+            mirrors=(ROOT / 'lab/_data/citations.yml',),
+        )
     except Exception as error:
         print(f'Citation import failed; retained the previous snapshot: {error}', file=sys.stderr)
         return 1

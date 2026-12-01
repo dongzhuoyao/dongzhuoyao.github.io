@@ -595,3 +595,37 @@ h2[id] {
     transform: none;
   }
 }
+
+/* Citation counts are rendered from the last verified Scholar snapshot. */
+.publication-entry .badges {
+  margin-top: 0.5rem;
+}
+
+.scholar-citation-badge {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid #d3dfeb;
+  border-radius: 4px;
+  overflow: hidden;
+  font: 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-decoration: none;
+
+  span {
+    background: #edf3f9;
+    color: #173b63;
+    padding: 3px 9px;
+  }
+
+  strong {
+    background: #173b63;
+    color: #ffffff;
+    padding: 3px 9px;
+    font-weight: 600;
+  }
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+    outline: 1px solid #173b63;
+  }
+}

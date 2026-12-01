@@ -132,6 +132,21 @@ class CitationTests(unittest.TestCase):
             self.assertEqual(yaml.safe_load(out.read_text()), expected)
             self.assertEqual(yaml.safe_load(cache.read_text()), expected)
 
+    def test_mirrors_updated_on_import_and_newer_cache_restore(self):
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory) / 'citations.yml'
+            cache = Path(directory) / 'cached.yml'
+            mirror = Path(directory) / 'lab/_data/citations.yml'
+            expected = snapshot()
+            collector.update(ID, out, cache, fetch=fetch(expected), mirrors=(mirror,))
+            self.assertEqual(yaml.safe_load(mirror.read_text()), expected)
+
+            newer = snapshot(count=20, fetched_at='2026-11-09T15:18:51+00:00')
+            collector.write_snapshot(cache, newer)
+            with self.assertRaises(OSError):
+                collector.update(ID, out, cache, fetch=fail, mirrors=(mirror,))
+            self.assertEqual(yaml.safe_load(mirror.read_text()), newer)
+
 
 if __name__ == '__main__':
     unittest.main()

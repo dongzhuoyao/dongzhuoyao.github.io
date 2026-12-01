@@ -72,4 +72,11 @@
       <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button" aria-label="Open website for {{ entry.title | strip_html | escape }}" title="Open website: {{ entry.title | strip_html | escape }}"><i class="fa-solid fa-globe" aria-hidden="true"></i> Website</a>
     {% endif %}
   </div>
+  {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id %}
+    {% capture scholar_badge %}{% include scholar-badge.liquid scholar_id=entry.google_scholar_id %}{% endcapture %}
+    {% assign scholar_badge = scholar_badge | strip %}
+    {% if scholar_badge != blank %}
+      <div class="badges">{{ scholar_badge }}</div>
+    {% endif %}
+  {% endif %}
 </div>
