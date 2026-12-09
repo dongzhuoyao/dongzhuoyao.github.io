@@ -1,66 +1,88 @@
 ---
-layout: about
+layout: lab-home
 title: About
 permalink: /
-
-profile: false
 
 announcements:
   scrollable: false
   limit: 3
-latest_posts: false
-selected_papers: false
-social: false
 ---
 
-<div class="lab-hero">
-  <p class="lab-eyebrow">VIBE Lab · HUST</p>
-  <p class="lab-intro">We develop <strong>generative intelligence systems</strong> that connect large-scale models with real-world perception and action.</p>
-  <p class="lab-affiliation">Based at <a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology</a>.</p>
-</div>
-
-<div id="join-us" class="alert alert-warning join-us-card mb-4" role="region" aria-label="Join VIBE Lab">
-  <div class="join-us-heading">Join VIBE Lab — Fall 2028</div>
-  <p class="join-us-copy">We are recruiting PhD and master’s students and research assistants. Bachelor’s and high school students are also welcome to join projects in generative and embodied AI.</p>
-  <div class="text-center">
-    <a class="btn btn-primary btn-sm" href="mailto:taohu620+application@gmail.com?subject=VIBE%20Lab%20Application">Apply by email <span aria-hidden="true">→</span></a>
+<header class="lab-masthead">
+  <img class="lab-masthead-art" src="{{ '/assets/img/lab-world-model-cover.jpg' | relative_url }}" alt="" width="1440" height="720" fetchpriority="high" decoding="async">
+  <div class="lab-masthead-copy">
+    <p class="lab-masthead-label">VIBE Lab</p>
+    <h1>Generative intelligence <em>for perception and action</em></h1>
+    <p>We build world models and generative systems that connect visual understanding with action in the real world.</p>
+    <div class="lab-masthead-links">
+      <a class="lab-button lab-button--light" href="#research-areas">Explore research <span aria-hidden="true">↘</span></a>
+      <a class="lab-button lab-button--outline" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
+  <a class="lab-masthead-affiliation" href="https://www.hust.edu.cn/">Huazhong University of Science and Technology <span aria-hidden="true">↗</span></a>
+</header>
+
+<section class="lab-section" aria-labelledby="research-areas">
+  <h2 id="research-areas">Research areas</h2>
+  <div class="lab-research-grid">
+    <article class="lab-research-area lab-research-area--lead">
+      <h3>World models</h3>
+      <p>We learn representations that predict how scenes evolve over time and support long-horizon video generation, planning, and embodied interaction.</p>
+    </article>
+    <article class="lab-research-area">
+      <h3>Generative AI</h3>
+      <p>We study diffusion, flow matching, and architectures that make high-quality generation more efficient.</p>
+    </article>
+    <article class="lab-research-area">
+      <h3>Vision &amp; embodied AI</h3>
+      <p>We connect large vision models and multimodal learning with robot learning and transfer from simulation to the real world.</p>
+    </article>
+  </div>
+</section>
+
+<div class="lab-editorial">
+  <section class="lab-work" aria-labelledby="research-projects">
+    <div class="lab-section-heading">
+      <h2 id="research-projects">Research projects</h2>
+      <a class="lab-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
+    </div>
+    <ul class="lab-work-list">
+      <li><a href="https://vibe-hust.github.io/elp_page/">
+        <div><h3>Evolving Loop Programs</h3><p>Discovering where and how frozen transformers should loop</p></div>
+        <span aria-hidden="true">↗</span>
+      </a></li>
+      <li><a href="https://vibe-hust.github.io/arlift_page/">
+        <div><h3>ARLIFT</h3><p>Higher-resolution video generation without retraining</p></div>
+        <span aria-hidden="true">↗</span>
+      </a></li>
+    </ul>
+  </section>
+  <section class="lab-updates" aria-labelledby="latest-news">
+    <div class="lab-section-heading">
+      <h2 id="latest-news">Latest news</h2>
+      <a class="lab-text-link" href="{{ '/news/' | relative_url }}">News archive <span aria-hidden="true">↗</span></a>
+    </div>
+    {% include news.liquid limit=true %}
+  </section>
 </div>
 
+<section class="lab-section lab-leadership" aria-labelledby="about">
+  <div class="lab-leadership-portrait">
+    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" width="200" height="200" loading="lazy" decoding="async" alt="Prof. Tao Hu">
+  </div>
+  <div class="lab-leadership-copy" markdown="1">
 ## About
 
-**Prof. Tao Hu (胡涛)** is a Full Professor at HUST whose research focuses on generative AI, including diffusion models, flow matching, and efficient generative architectures. He received his Ph.D. from the [University of Amsterdam](https://www.uva.nl/) in 2023 (B.S., Wuhan University; M.S., Peking University), supervised by [Prof. Cees Snoek](https://www.ceessnoek.info/) at [VISlab](https://ivi.fnwi.uva.nl/vislab/). He then conducted postdoctoral research with [Prof. Björn Ommer](https://ommer-lab.com/people/ommer/) at the [CompVis Group](https://ommer-lab.com/), LMU Munich.
+**Prof. Tao Hu (胡涛)** leads VIBE Lab and is a Full Professor at HUST. He studies generative AI, including diffusion models, flow matching, and efficient generative architectures. He received his Ph.D. from the [University of Amsterdam](https://www.uva.nl/) in 2023, supervised by [Prof. Cees Snoek](https://www.ceessnoek.info/) at [VISlab](https://ivi.fnwi.uva.nl/vislab/). He holds a B.S. from Wuhan University and an M.S. from Peking University. After his Ph.D., he worked with [Prof. Björn Ommer](https://ommer-lab.com/people/ommer/) at the [CompVis Group](https://ommer-lab.com/), LMU Munich.
 
 His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Selected contributions include [DepthFM](https://depthfm.github.io/) (AAAI 2025 Oral), [ZigMa](https://taohu.me/zigma/) (ECCV 2024), and [Self-Guided Diffusion Models](https://arxiv.org/abs/2210.06462) (CVPR 2023).
 
-<div class="profile-links">
-  <a href="https://taohu.me">Personal Homepage</a>
-  <a href="https://scholar.google.com/citations?user=EchdyZEAAAAJ">Google Scholar</a>
+<div class="lab-profile-links">
+  <a class="lab-text-link" href="https://taohu.me/">Personal homepage <span aria-hidden="true">↗</span></a>
+  <a class="lab-text-link" href="https://scholar.google.com/citations?user=EchdyZEAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
 </div>
-
----
-
-## Latest News
-
-{% include news.liquid limit=true %}
-
-<p class="section-link"><a href="{{ '/news/' | relative_url }}">View all news <span aria-hidden="true">→</span></a></p>
-
----
-
-## Research Areas
-
-- **World Model** — Predictive representations for long-horizon video generation, planning, and embodied interaction
-- **Generative AI** — Diffusion, flow matching, and efficient generative architectures
-- **Vision & Embodied AI** — Large vision models, multimodal learning, robot learning, and sim-to-real embodied intelligence
-
-### What We Offer
-
-- Supportive and collaborative research environment
-- Strong mentorship and international collaboration network
-- Access to substantial computing resources
-- Codex API reimbursement
-- Opportunities to publish at leading venues such as CVPR, ICCV, NeurIPS, and ICLR
+  </div>
+</section>
 
 ---
 
@@ -259,3 +281,20 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     <p class="small member-links"><a href="https://openreview.net/profile?id=~Rongfeng_Guo1">OpenReview</a> · <a href="https://orcid.org/0009-0003-3744-3390">ORCID</a></p>
   </div>
 </div>
+
+<section id="join-us" class="lab-recruiting" aria-labelledby="join-us-heading">
+  <div>
+    <p class="lab-recruiting-term">Fall 2028 recruitment</p>
+    <h2 id="join-us-heading">Join VIBE Lab</h2>
+    <p>We are recruiting PhD and master’s students and research assistants. Bachelor’s and high school students are also welcome to join projects in generative and embodied AI.</p>
+    <a class="lab-button lab-button--light" href="mailto:taohu620+application@gmail.com?subject=VIBE%20Lab%20Application">Apply by email <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="lab-recruiting-offer">
+    <h3 id="what-we-offer">What we offer</h3>
+    <ul>
+      <li>A collaborative research environment and close mentorship</li>
+      <li>Access to substantial computing resources and Codex API reimbursement</li>
+      <li>International collaboration and opportunities to publish at leading venues</li>
+    </ul>
+  </div>
+</section>

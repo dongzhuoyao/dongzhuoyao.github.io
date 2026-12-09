@@ -57,26 +57,33 @@
     {% endif %}
   </div>
 
-  <div class="links">
+  <div class="publication-actions">
     {% if entry.pdf %}
-      {% if entry.pdf contains '://' %}
-        <a href="{{ entry.pdf }}" class="btn btn-sm z-depth-0" role="button" aria-label="Open PDF for {{ entry.title | strip_html | escape }}" title="Open PDF: {{ entry.title | strip_html | escape }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</a>
-      {% else %}
-        <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button" aria-label="Open PDF for {{ entry.title | strip_html | escape }}" title="Open PDF: {{ entry.title | strip_html | escape }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</a>
-      {% endif %}
+      {% assign pdf_url = entry.pdf %}
+      {% unless entry.pdf contains '://' %}
+        {% assign pdf_url = entry.pdf | prepend: '/assets/pdf/' | relative_url %}
+      {% endunless %}
+      <a href="{{ pdf_url }}" class="publication-action" aria-label="Open PDF for {{ entry.title | strip_html | escape }}">
+        {% include publication-icon.liquid name='pdf' %} PDF
+      </a>
     {% endif %}
     {% if entry.code %}
-      <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button" aria-label="Open code for {{ entry.title | strip_html | escape }}" title="Open code: {{ entry.title | strip_html | escape }}"><i class="fa-solid fa-code" aria-hidden="true"></i> Code</a>
+      {% assign code_icon = 'code' %}
+      {% assign code_host = entry.code | split: '://' | last | split: '/' | first | downcase %}
+      {% if code_host == 'github.com' %}
+        {% assign code_icon = 'github' %}
+      {% endif %}
+      <a href="{{ entry.code }}" class="publication-action" aria-label="Open code for {{ entry.title | strip_html | escape }}">
+        {% include publication-icon.liquid name=code_icon %} Code
+      </a>
     {% endif %}
     {% if entry.website %}
-      <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button" aria-label="Open website for {{ entry.title | strip_html | escape }}" title="Open website: {{ entry.title | strip_html | escape }}"><i class="fa-solid fa-globe" aria-hidden="true"></i> Website</a>
+      <a href="{{ entry.website }}" class="publication-action" aria-label="Open website for {{ entry.title | strip_html | escape }}">
+        {% include publication-icon.liquid name='website' %} Website
+      </a>
+    {% endif %}
+    {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id %}
+      {% include scholar-badge.liquid scholar_id=entry.google_scholar_id %}
     {% endif %}
   </div>
-  {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id %}
-    {% capture scholar_badge %}{% include scholar-badge.liquid scholar_id=entry.google_scholar_id %}{% endcapture %}
-    {% assign scholar_badge = scholar_badge | strip %}
-    {% if scholar_badge != blank %}
-      <div class="badges">{{ scholar_badge }}</div>
-    {% endif %}
-  {% endif %}
 </div>
