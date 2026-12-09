@@ -12,8 +12,8 @@ announcements:
   <img class="lab-masthead-art" src="{{ '/assets/img/lab-world-model-cover.jpg' | relative_url }}" alt="" width="1440" height="720" fetchpriority="high" decoding="async">
   <div class="lab-masthead-copy">
     <p class="lab-masthead-label">VIBE Lab</p>
-    <h1>Generative intelligence <em>for perception and action</em></h1>
-    <p>We build world models and generative systems that connect visual understanding with action in the real world.</p>
+    <h1>World models <em>and visual intelligence</em></h1>
+    <p>We develop generative models for long-horizon video and study how predicting what happens next can help embodied agents plan and act.</p>
     <div class="lab-masthead-links">
       <a class="lab-button lab-button--light" href="#research-areas">Explore research <span aria-hidden="true">↘</span></a>
       <a class="lab-button lab-button--outline" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
