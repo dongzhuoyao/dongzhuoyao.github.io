@@ -13,7 +13,7 @@ announcements:
   <div class="lab-masthead-copy">
     <p class="lab-masthead-label">VIBE Lab</p>
     <h1>World models <em>and visual intelligence</em></h1>
-    <p>We develop generative models for long-horizon video and study how predicting what happens next can help embodied agents plan and act.</p>
+    <p>We develop models for interactive, closed-loop simulation. Our work focuses on memory, long-horizon video generation, and efficient inference.</p>
     <div class="lab-masthead-links">
       <a class="lab-button lab-button--light" href="#research-areas">Explore research <span aria-hidden="true">↘</span></a>
       <a class="lab-button lab-button--outline" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
@@ -27,7 +27,7 @@ announcements:
   <div class="lab-research-grid">
     <article class="lab-research-area lab-research-area--lead">
       <h3>World models</h3>
-      <p>We learn representations that predict how scenes evolve over time and support long-horizon video generation, planning, and embodied interaction.</p>
+      <p>We study how models can remember past events, predict how scenes evolve, and generate future states that respond to actions.</p>
     </article>
     <article class="lab-research-area">
       <h3>Generative AI</h3>
@@ -37,6 +37,19 @@ announcements:
       <h3>Vision &amp; embodied AI</h3>
       <p>We connect large vision models and multimodal learning with robot learning and transfer from simulation to the real world.</p>
     </article>
+  </div>
+  <div class="lab-research-keywords">
+    <h3>Research keywords</h3>
+    <ul>
+      <li>Memory in World Model</li>
+      <li>Efficiency in World Model</li>
+      <li>Multiplayer World Models</li>
+      <li>Rolling-Based, Continuation-Based World Model</li>
+      <li>Loop Transformer</li>
+      <li>Tokenizer-Free</li>
+      <li>Continuous Discrete Diffusion</li>
+      <li>Weight-Space Programming</li>
+    </ul>
   </div>
 </section>
 

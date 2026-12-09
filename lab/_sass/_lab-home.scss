@@ -232,6 +232,51 @@
   }
 }
 
+.lab-research-keywords {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.65rem 1.65rem;
+  margin-top: 1.65rem;
+  padding: 1rem 0;
+  border-block: 1px solid var(--lab-rule);
+
+  h3 {
+    margin: 0;
+    color: var(--lab-ink);
+    font-size: 0.85rem;
+    font-weight: 650;
+    line-height: 1.5;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 1.15rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    padding-inline-start: 0.65rem;
+    color: var(--lab-accent);
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  li::before {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0.66em;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+  }
+}
+
 .lab-editorial {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -525,6 +570,7 @@
   }
 
   .lab-research-grid,
+  .lab-research-keywords,
   .lab-leadership {
     grid-template-columns: 1fr;
   }
