@@ -78,8 +78,8 @@
       </a>
     {% endif %}
     {% if entry.website %}
-      <a href="{{ entry.website }}" class="publication-action" aria-label="Open website for {{ entry.title | strip_html | escape }}">
-        {% include publication-icon.liquid name='website' %} Website
+      <a href="{{ entry.website }}" class="publication-action" aria-label="Open project page for {{ entry.title | strip_html | escape }}">
+        {% include publication-icon.liquid name='website' %} Project Page
       </a>
     {% endif %}
     {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id %}
