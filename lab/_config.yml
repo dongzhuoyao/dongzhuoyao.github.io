@@ -16,8 +16,8 @@ keywords: generative ai, agents, visual intelligence, embodied ai, robotics, lar
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: vibe-logo.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://taohu.me # the canonical hostname for the public site
-baseurl: /lab # the subpath of your site, e.g. /blog/. Leave blank for root
+url: https://hulab.page # the canonical hostname for the public site
+baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: true # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button

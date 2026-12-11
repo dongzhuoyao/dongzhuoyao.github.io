@@ -135,12 +135,10 @@ jobs:
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert
           scripts/build_all.sh
-      - name: Purge unused CSS for both sites 🧹
+      - name: Purge unused CSS for the personal site 🧹
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-          cd lab
-          SITE_DIR=../_site/lab purgecss -c purgecss.config.js
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4

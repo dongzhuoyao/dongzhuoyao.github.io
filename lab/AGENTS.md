@@ -8,7 +8,7 @@ Guidance for Codex when working with this repository.
 - Preserve existing patterns and structure; prefer incremental edits over large rewrites.
 
 ## Project Overview
-Research lab website built with Jekyll using the [al-folio](https://github.com/alshedivat/al-folio) theme, hosted on GitHub Pages at `dongzhuoyao.github.io/lab`. The lab is VIBE at HUST, China. The site highlights a basic intro of the PI, the team, and current open opportunities.
+Research lab website built with Jekyll using the [al-folio](https://github.com/alshedivat/al-folio) theme, hosted on GitHub Pages at `https://hulab.page/`. The lab is VIBE at HUST, China. The site highlights a basic intro of the PI, the team, and current open opportunities.
 
 ## Tech Stack
 - Static site generator: Jekyll

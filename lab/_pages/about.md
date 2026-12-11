@@ -60,11 +60,11 @@ announcements:
       <a class="lab-text-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
     </div>
     <ul class="lab-work-list">
-      <li><a href="https://vibe-hust.github.io/elp_page/">
+      <li><a href="https://hulab.page/elp_page/">
         <div><h3>Evolving Loop Programs</h3><p>Discovering where and how frozen transformers should loop</p></div>
         <span aria-hidden="true">↗</span>
       </a></li>
-      <li><a href="https://vibe-hust.github.io/arlift_page/">
+      <li><a href="https://hulab.page/arlift_page/">
         <div><h3>ARLIFT</h3><p>Higher-resolution video generation without retraining</p></div>
         <span aria-hidden="true">↗</span>
       </a></li>

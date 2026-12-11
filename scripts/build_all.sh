@@ -17,9 +17,7 @@ fi
 
 config_value="$(IFS=,; echo "${personal_config[*]}")"
 bundle exec jekyll build --config "$config_value" --destination "$site_root/_site"
-(
-  cd "$site_root/lab"
-  BUNDLE_GEMFILE="$site_root/Gemfile" bundle exec jekyll build --destination "$site_root/_site/lab"
-)
+scripts/build_lab.sh "$site_root/_site-lab"
+ruby scripts/build_lab_redirects.rb "$site_root/_site-lab" "$site_root/_site/lab"
 
-echo "Built taohu.me and taohu.me/lab into $site_root/_site"
+echo "Built taohu.me into $site_root/_site and hulab.page into $site_root/_site-lab"

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Four new VIBE Lab preprints are now available with project pages and code: [Evolving Loop Programs (ELP)](https://vibe-hust.github.io/elp_page/), [AutoCache](https://vibe-hust.github.io/autocache_page/), [ARLIFT](https://vibe-hust.github.io/arlift_page/), and [TimeWeave](https://vibe-hust.github.io/timeweave_page/).
+Four new VIBE Lab preprints are now available with project pages and code: [Evolving Loop Programs (ELP)](https://hulab.page/elp_page/), [AutoCache](https://hulab.page/autocache_page/), [ARLIFT](https://hulab.page/arlift_page/), and [TimeWeave](https://hulab.page/timeweave_page/).

@@ -62,5 +62,5 @@ if check_only
     exit 1
   end
 else
-  puts "Synchronized publications and news for taohu.me and taohu.me/lab."
+  puts "Synchronized publications and news for taohu.me and hulab.page."
 end
