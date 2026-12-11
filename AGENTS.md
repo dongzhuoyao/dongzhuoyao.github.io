@@ -1,9 +1,9 @@
 # Unified website guidance
 
-This repository publishes two Jekyll sites in one GitHub Pages artifact:
+This repository holds the Jekyll source for both websites:
 
 - The repository root builds `https://taohu.me/`.
-- `lab/` builds `https://taohu.me/lab/`.
+- `lab/` builds `https://hulab.page/` via `vibe-hust/vibe-hust.github.io`.
 
 ## Shared sources
 

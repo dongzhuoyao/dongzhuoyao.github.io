@@ -1,8 +1,8 @@
-# Managing taohu.me and taohu.me/lab
+# Managing taohu.me and hulab.page
 
-This repository owns both websites and deploys them as one GitHub Pages artifact.
-The personal website remains at the repository root. The VIBE Lab website lives
-in `lab/` and is built with `/lab` as its base URL.
+This repository holds the Jekyll source for both websites. The personal website
+lives at the repository root. The VIBE Lab source lives in `lab/` and builds
+with an empty base URL for `https://hulab.page/`.
 
 ## Shared content
 
@@ -32,18 +32,23 @@ Build both sites without Docker:
 scripts/build_all.sh
 ```
 
-Build and preview both sites from one local server:
+Build and preview both sites on separate local ports:
 
 ```bash
 scripts/preview_all.sh
 ```
 
-The preview URLs are `http://127.0.0.1:4000/` and
-`http://127.0.0.1:4000/lab/`.
+The default preview URLs are `http://127.0.0.1:4000/` for the personal site and
+`http://127.0.0.1:4001/` for the lab site.
 
 ## Deployment
 
-The root `.github/workflows/deploy.yml` workflow builds both sites. It publishes
-the personal site at the artifact root and the lab site in `_site/lab/`. The
-nested workflow under `lab/.github/` is retained only as repository history and
-does not run from this monorepo.
+The root `.github/workflows/deploy.yml` workflow publishes `_site/` to taohu.me.
+The old `/lab/` pages in that artifact redirect to their counterparts on
+hulab.page and preserve query strings and anchors in the browser. The legacy
+asset and feed URLs remain available.
+
+The [organization site workflow](https://github.com/vibe-hust/vibe-hust.github.io/actions)
+builds the lab from this repository's `main` branch on a schedule. Run **Deploy
+VIBE Lab** there for an immediate publication. The nested workflow in
+`lab/.github/` does not run from this repository.
