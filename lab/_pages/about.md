@@ -108,6 +108,7 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     </a>
     <h6 class="mb-0"><a href="https://taohu.me/">Tao Hu</a></h6>
     <p class="text-muted small member-meta">Head</p>
+    <p class="small member-focus">World models · diffusion and flow matching</p>
     <p class="small member-links"><a href="https://taohu.me/">taohu.me</a></p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
@@ -116,13 +117,14 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     </a>
     <h6 class="mb-0"><a href="https://github.com/cheyan9">Yang Chen</a></h6>
     <p class="text-muted small member-meta">PhD Student (2026–Present)</p>
-    <p class="small member-focus">Robust vision · test-time inference</p>
+    <p class="small member-focus">Looped transformers · robust visual inference</p>
     <p class="small member-links"><a href="https://github.com/cheyan9">GitHub</a></p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
     <img src="{{ '/assets/img/members/chengsong-qu.jpg' | relative_url }}" class="profile-avatar" width="120" height="120" loading="lazy" decoding="async" alt="Chengsong Qu">
     <h6 class="mb-0">Chengsong Qu</h6>
     <p class="text-muted small member-meta">Incoming PhD Student (2027–Present)<br>Bachelor’s, HUST</p>
+    <p class="small member-focus">Long-horizon video generation · temporal control</p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
     <a href="https://scholar.google.com/citations?user=CwT5bq4AAAAJ&hl=zh-CN">
@@ -130,7 +132,7 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     </a>
     <h6 class="mb-0"><a href="https://scholar.google.com/citations?user=CwT5bq4AAAAJ&hl=zh-CN">Runting Li</a></h6>
     <p class="text-muted small member-meta">Incoming PhD Student (2027–Present)<br>Bachelor’s, Hainan University</p>
-    <p class="small member-focus">Rectified flow · visual perception</p>
+    <p class="small member-focus">Rectified flow · controllable video generation</p>
     <p class="small member-links"><a href="https://scholar.google.com/citations?user=CwT5bq4AAAAJ&hl=zh-CN">Google Scholar</a></p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
@@ -139,6 +141,7 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     </a>
     <h6 class="mb-0"><a href="https://github.com/shuiiiiyu">Canyu Shen</a></h6>
     <p class="text-muted small member-meta">Incoming Master’s Student (2027–Present)<br>Bachelor’s, Tongji University</p>
+    <p class="small member-focus">Agent-designed caching · efficient image and video generation</p>
     <p class="small member-links"><a href="https://github.com/shuiiiiyu">GitHub</a></p>
   </div>
   <div class="col-6 col-md-3 text-center person-card">
@@ -147,6 +150,7 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
     </a>
     <h6 class="mb-0"><a href="https://github.com/TetuDegit">Gezhi Zhu</a></h6>
     <p class="text-muted small member-meta">Incoming Master’s Student (2027–Present)<br>Bachelor’s, HUST</p>
+    <p class="small member-focus">Autoregressive video generation · resolution extrapolation</p>
     <p class="small member-links"><a href="https://github.com/TetuDegit">GitHub</a></p>
   </div>
 </div>
