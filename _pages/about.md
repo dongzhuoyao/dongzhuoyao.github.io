@@ -11,8 +11,6 @@ latest_posts: false
 selected_papers: false
 social: true
 recent_preprints: |
-  ## Recent preprints
-
   - **Nov 26, 2026** [Evolving Loop Programs: Discovering How Frozen Transformers Should Loop](https://hulab.page/elp_page/)
   - **Nov 26, 2026** [AutoCache: Agent-Designed Caching for Image and Video Generation](https://hulab.page/autocache_page/)
   - **Nov 26, 2026** [ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation](https://hulab.page/arlift_page/)
