@@ -11,7 +11,7 @@ announcements:
 <header class="lab-masthead">
   <img class="lab-masthead-art" src="{{ '/assets/img/lab-world-model-cover.jpg' | relative_url }}" alt="" width="1440" height="720" fetchpriority="high" decoding="async">
   <div class="lab-masthead-copy">
-    <p class="lab-masthead-label">VIBE Lab</p>
+    <p class="lab-masthead-label">{{ site.title | escape }}</p>
     <h1>World models <em>and visual intelligence</em></h1>
     <p>We develop models for interactive, closed-loop simulation. Our work focuses on memory, long-horizon video generation, and efficient inference.</p>
     <div class="lab-masthead-links">
@@ -86,7 +86,7 @@ announcements:
   <div class="lab-leadership-copy" markdown="1">
 ## About
 
-**Prof. Tao Hu (胡涛)** leads VIBE Lab and is a Full Professor at HUST. He studies generative AI, including diffusion models, flow matching, and efficient generative architectures. He received his Ph.D. from the [University of Amsterdam](https://www.uva.nl/) in 2023, supervised by [Prof. Cees Snoek](https://www.ceessnoek.info/) at [VISlab](https://ivi.fnwi.uva.nl/vislab/). He holds a B.S. from Wuhan University and an M.S. from Peking University. After his Ph.D., he worked with [Prof. Björn Ommer](https://ommer-lab.com/people/ommer/) at the [CompVis Group](https://ommer-lab.com/), LMU Munich.
+**Prof. Tao Hu (胡涛)** leads HuLab and is a Full Professor at HUST. He studies generative AI, including diffusion models, flow matching, and efficient generative architectures. He received his Ph.D. from the [University of Amsterdam](https://www.uva.nl/) in 2023, supervised by [Prof. Cees Snoek](https://www.ceessnoek.info/) at [VISlab](https://ivi.fnwi.uva.nl/vislab/). He holds a B.S. from Wuhan University and an M.S. from Peking University. After his Ph.D., he worked with [Prof. Björn Ommer](https://ommer-lab.com/people/ommer/) at the [CompVis Group](https://ommer-lab.com/), LMU Munich.
 
 His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Selected contributions include [DepthFM](https://depthfm.github.io/) (AAAI 2025 Oral), [ZigMa](https://taohu.me/zigma/) (ECCV 2024), and [Self-Guided Diffusion Models](https://arxiv.org/abs/2210.06462) (CVPR 2023).
 
@@ -302,9 +302,9 @@ His work has appeared at CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, and T-PAMI. Sele
 <section id="join-us" class="lab-recruiting" aria-labelledby="join-us-heading">
   <div>
     <p class="lab-recruiting-term">Fall 2028 recruitment</p>
-    <h2 id="join-us-heading">Join VIBE Lab</h2>
+    <h2 id="join-us-heading">Join {{ site.title | escape }}</h2>
     <p>We are recruiting PhD and master’s students and research assistants. Bachelor’s and high school students are also welcome to join projects in generative and embodied AI.</p>
-    <a class="lab-button lab-button--light" href="mailto:taohu620+application@gmail.com?subject=VIBE%20Lab%20Application">Apply by email <span aria-hidden="true">↗</span></a>
+    <a class="lab-button lab-button--light" href="mailto:taohu620+application@gmail.com?subject={{ site.title | append: ' Application' | uri_escape }}">Apply by email <span aria-hidden="true">↗</span></a>
   </div>
   <div class="lab-recruiting-offer">
     <h3 id="what-we-offer">What we offer</h3>

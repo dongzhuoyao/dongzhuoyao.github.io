@@ -39,6 +39,6 @@
     <line x1="145" y1="120" x2="100" y2="145" />
   </g>
 
-  <!-- VIBE text -->
-  <text x="100" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#1f2937">VIBE</text>
+  <!-- HuLab wordmark -->
+  <text x="100" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#1f2937">HuLab</text>
 </svg>
