@@ -1,7 +1,7 @@
 # Managing taohu.me and hulab.page
 
 This repository holds the Jekyll source for both websites. The personal website
-lives at the repository root. The VIBE Lab source lives in `lab/` and builds
+lives at the repository root. The HuLab source lives in `lab/` and builds
 with an empty base URL for `https://hulab.page/`.
 
 ## Shared content
@@ -50,5 +50,5 @@ asset and feed URLs remain available.
 
 The [organization site workflow](https://github.com/vibe-hust/vibe-hust.github.io/actions)
 builds the lab from this repository's `main` branch on a schedule. Run **Deploy
-VIBE Lab** there for an immediate publication. The nested workflow in
+HuLab** there for an immediate publication. The nested workflow in
 `lab/.github/` does not run from this repository.
