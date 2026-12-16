@@ -51,6 +51,18 @@
             </a>
           </li>
 
+          {% assign blog_page = site.pages | where: 'url', '/blog/' | first %}
+          {% unless blog_page %}
+            {% assign blog_page = site.pages | where: 'url', '/blog/index.html' | first %}
+          {% endunless %}
+          {% if blog_page.nav %}
+            <li class="nav-item{% if page.url contains '/blog/' %} active{% endif %}">
+              <a class="nav-link" href="{{ '/blog/' | relative_url }}"{% if page.url == blog_page.url %} aria-current="page"{% endif %}>
+                {{- blog_page.title -}}
+              </a>
+            </li>
+          {% endif %}
+
           <!-- Homepage sections -->
           <li class="nav-item">
             <a class="nav-link" href="{{ '/' | relative_url }}#research-areas">Research</a>
@@ -65,7 +77,7 @@
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null %}
+            {% if p.nav and p.autogen == null and p.url != blog_page.url %}
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}

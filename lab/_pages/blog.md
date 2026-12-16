@@ -1,9 +1,8 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
-nav: false
-published: false
+title: Blog
+nav: true
 nav_order: 1
 pagination:
   enabled: true
@@ -186,6 +185,8 @@ pagination:
 {% endif %}
     </li>
 
+    {% else %}
+    <li>No posts yet.</li>
     {% endfor %}
 
   </ul>
